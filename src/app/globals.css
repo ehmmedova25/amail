@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #191919;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-poppins: var(--font-poppins);
+  --font-open-sans: var(--font-open-sans);
+
+  --color-brand-green: #248f34;
+  --color-brand-green-accent: #64bb8b;
+  --color-brand-green-light: #e5ffe9;
+  --color-brand-green-badge: #e5fae8;
+  --color-brand-green-hover: #f0fff2;
+  --color-text-primary: #191919;
+  --color-text-secondary: #737373;
+  --color-text-muted: #9c9c9c;
+  --color-border-input: #c7c7c7;
+  --color-border-light: #f0f0f0;
+  --color-section-bg: #f9fafb;
+  --color-panel-bg: #f9f9f9;
+  --color-app-bg: #f2f7fd;
+  --color-error: #ff3939;
+  --color-avatar-orange: #f27a1b;
+  --color-avatar-pink: #ffc9c5;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.font-poppins {
+  font-family: var(--font-poppins), sans-serif;
+}
+
+.font-open-sans {
+  font-family: var(--font-open-sans), sans-serif;
+}
+
+@keyframes bg-drift {
+  0%,
+  100% {
+    transform: scale(1.06) translate(0, 0);
+  }
+  50% {
+    transform: scale(1.14) translate(-1.5%, -1%);
+  }
+}
+
+.animate-bg-drift {
+  animation: bg-drift 22s ease-in-out infinite;
+}
